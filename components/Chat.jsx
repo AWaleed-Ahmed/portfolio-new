@@ -74,7 +74,7 @@ export default function Chat() {
 						<div className="bg-black text-white p-4 flex justify-between items-center">
 							<div className="flex items-center gap-3">
 								<FontAwesomeIcon icon={faRobot} className="text-xl" />
-								<h3 className="font-semibold tracking-wide">Hanelore's Assistant</h3>
+								<h3 className="font-semibold tracking-wide">Hanelore&apos;s Assistant</h3>
 							</div>
 							<button onClick={() => setIsOpen(false)} className="hover:text-gray-300 transition-colors">
 								<FontAwesomeIcon icon={faTimes} className="text-xl" />

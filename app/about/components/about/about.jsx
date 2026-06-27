@@ -127,7 +127,7 @@ export default function About() {
 							<li><span className="font-semibold text-black">Learned to Code:</span> I’ve developed a solid foundation in C++, Python, and HTML, which has been incredibly rewarding.</li>
 						</ul>
 						<p>
-							I am super passionate about roles where software brings real systems to life—whether that’s in industrial automation, systems engineering, or technical software development. My ultimate goal is to help teams optimize their processes, boost reliability, and perfectly bridge the gap between mechanical hardware and digital solutions. Work is always better when you're doing it with a great team, and I love making good friends in the workplace while we solve tough problems together.
+							I am super passionate about roles where software brings real systems to life—whether that’s in industrial automation, systems engineering, or technical software development. My ultimate goal is to help teams optimize their processes, boost reliability, and perfectly bridge the gap between mechanical hardware and digital solutions. Work is always better when you&apos;re doing it with a great team, and I love making good friends in the workplace while we solve tough problems together.
 						</p>
 					</div>
 					<Card />
