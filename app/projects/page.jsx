@@ -6,9 +6,7 @@ import Button from "@/components/Button";
 import Image from "next/image";
 
 // images
-import Intervyou1 from "@/public/image/projects/web/intervyou/intervyou-1.png";
-import Intervyou2 from "@/public/image/projects/web/intervyou/intervyou-2.jpeg";
-import Intervyou3 from "@/public/image/projects/web/intervyou/intervyou-3.webp";
+// Strata images will be loaded from /strata/1.png, /strata/2.png, /strata/3.png in the public directory
 import ProjectAll from "@/public/image/projects.png";
 
 import Hr from "@/components/Hr";
@@ -20,7 +18,6 @@ import { faChevronLeft } from "@fortawesome/free-solid-svg-icons";
 
 const category = {
 	1: "Web Development",
-	2: "AI & Machine Learning",
 	9: "Other",
 };
 
@@ -46,7 +43,7 @@ export default function Page() {
 							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
 							<Image
 								src={ProjectAll}
-								alt="Alvalens"
+								alt="Hannelore"
 								fill
 								placeholder="blur"
 								className="object-cover"
@@ -99,13 +96,10 @@ export default function Page() {
 										x: 0,
 									}}
 									className="relative w-full h-full shadow-lg">
-									<Image
-										src={Intervyou1}
-										alt="Alvalens"
-										fill
-										placeholder="blur"
-										className="rat object-cover"
-										sizes="50vw"
+									<img
+										src="/image/strata/image.png"
+										alt="StrataLayer"
+										className="w-full h-full object-cover rounded-lg"
 									/>
 								</motion.div>
 							</div>
@@ -123,14 +117,10 @@ export default function Page() {
 									}}
 									transition={{ delay: 0.3 }}
 									className="relative w-full h-full shadow-lg ">
-									<Image
-										src={Intervyou3}
-										alt="Alvalens"
-										fill
-										placeholder="blur"
-										className="object-cover"
-										style={{ objectPosition: "0% 0%" }}
-										sizes="40vw"
+									<img
+										src="/image/strata/image%20copy%202.png"
+										alt="StrataLayer"
+										className="w-full h-full object-cover rounded-lg"
 									/>
 								</motion.div>
 							</div>
@@ -150,13 +140,10 @@ export default function Page() {
 										delay: 0.5,
 									}}
 									className="relative w-full h-full shadow-lg">
-									<Image
-										src={Intervyou2}
-										alt="Alvalens"
-										fill
-										placeholder="blur"
-										className="object-cover"
-										sizes="40vw"
+									<img
+										src="/image/strata/image%20copy%203.png"
+										alt="StrataLayer"
+										className="w-full h-full object-cover rounded-lg"
 									/>
 								</motion.div>
 							</div>
@@ -177,25 +164,27 @@ export default function Page() {
 							type: "spring",
 						}}>
 						<h2 className="text-2xl font-bold tracking-wider mb-3">
-							Intervyou AI
+							StrataLayer Systems
 						</h2>
 						<p className="text-gray-600 text-justify title text-lg">
-							AI Based interview Preparation Website created to help fresh
-							graduates and job seekers prepare for interviews and optimize
-							their CV through AI-powered features. The website is built using
-							Next.js, TypeScript, Tailwind CSS, Shadcn UI, Prisma, and MySQL
-							(TiDB). This website can comprehensively analyze the user&apos;s
-							interview performance by providing a analysis of the user&apos;s
-							answer, gesture, and material recommendation to improve the user&apos;s
-							interview skills.
+							<strong>Core Gateway Engine</strong> - Zero-egress telemetry minimization. 
+							Cut telemetry bloat before it leaves the edge. StrataLayer compresses noisy JSON telemetry, 
+							measures the savings, and shows the result in a clean operational dashboard. 
+							It simulates an edge gateway that accepts telemetry, normalizes the payload, gzips it, 
+							and returns compression metrics for DevOps and FinOps teams.
 						</p>{" "}
 						<div className="mt-3">
 							<Button variation="primary">
-								<Link href="projects/intervyou">More</Link>
+								<a
+									href="https://github.com/Deppner-Hanelore/stratalayer"
+									target="_blank"
+									rel="noopener noreferrer">
+									Source
+								</a>
 							</Button>
 							<Button variation="secondary">
 								<a
-									href="https://www.intervyou.me"
+									href="https://stratalayer.vercel.app/"
 									target="_blank"
 									rel="noopener noreferrer">
 									Preview

@@ -28,10 +28,8 @@ function Wrapper({ children }) {
 }
 
 export default function Quote() {
-	const text1 = '"There are no limits to what you can accomplish'.split(" ");
-	const text2 = 'except the limits you place on your own thinking."'.split(
-		" "
-	);
+	const text1 = `"I'm a first year computer science student and`.split(" ");
+	const text2 = `my mission in life is to make life easier the best I can"`.split(" ");
 	const [ref, isIntersecting] = useIntersectionObserver();
 
 	return (

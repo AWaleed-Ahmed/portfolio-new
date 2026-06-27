@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import Button from "@/components/Button";
-import Image from "next/image";
+import Image from "next/image.js";
 import FixedButton from "@/components/FixedButton";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -13,7 +13,7 @@ import Experience from "./components/experience.jsx";
 import Education from "./components/education.jsx";
 
 // images
-import Hero from "@/public/image/me2.jpg";
+import Hero from "@/public/aboutme/image.png";
 
 import Hr from "@/components/Hr";
 import About from "./components/about/about.jsx";
@@ -42,7 +42,7 @@ export default function Page() {
 							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
 							<Image
 								src={Hero}
-								alt="Alvalen Shafel"
+								alt="Hanelore Deppner"
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"

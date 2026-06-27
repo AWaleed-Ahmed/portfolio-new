@@ -10,7 +10,7 @@ import Projects from "@/json/data.json";
 import Link from "next/link";
 
 export default function Page() {
-	const projects = Projects.Projects;
+	const projects = Projects.Projects.filter((p) => p.slug !== "brl-cad");
 	return (
 		<>
 			<main className="overflow-hidden">

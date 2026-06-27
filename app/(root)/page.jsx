@@ -1,5 +1,5 @@
-// Copyright (C) 2025 Alvalen Bilyunazra
-// This file is part of Alvalens-porto-2-nextJs.
+// Copyright (C) 2025 Hannelore Deppner
+// This file is part of hanne-port.
 // Licensed under the GNU GPL v3.0. See LICENSE for details.
 
 "use client";
@@ -9,19 +9,14 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { FullPageWrapper, Section, useFullPage } from "@alvalens/react-fullpage-snap";
 
-// components
 import Button from "@/components/Button";
-import Me from "@/public/image/alvalen-front.webp";
-import MeAbout from "@/public/image/me2.jpg";
 import Setup from "@/public/image/setup.jpg";
-import ProjectAll from "@/public/image/projects.png";
 import Hr from "@/components/Hr";
+import ProjectAll from "@/public/image/projects.png";
 // icons
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faInstagram } from "@fortawesome/free-brands-svg-icons";
 import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
-import { faDiscord } from "@fortawesome/free-brands-svg-icons";
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 function ScrollIndicator() {
@@ -75,14 +70,11 @@ const MyPage = () => {
 							type: "spring",
 						}}>
 						<div className="block md:hidden col-span-1 mx-auto my-10">
-							<div className="bg-slate-500 rounded-full h-60 w-60 grayscale hover:grayscale-0 transition-all ease duration-300">
-								<Image
-									src={Me}
-									width={500}
-									height={500}
-									className="rounded-full w-full h-full object-cover "
-									alt="Alvalens"
-									placeholder="blur"
+							<div className="bg-slate-500 rounded-full h-60 w-60 grayscale transition-all ease duration-300">
+								<img
+								src="/aboutme/image.png"
+									className="rounded-full w-full h-full object-cover"
+									alt="Hannelore Deppner"
 								/>
 							</div>
 						</div>
@@ -94,7 +86,7 @@ const MyPage = () => {
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Alvalen Shafel
+							Hanelore Deppner
 						</motion.h3>
 						<motion.h1
 							className="text-black text-4xl md:text-6xl lg:text-6xl 2xl:text-8xl font-bold my-2 md:my-5"
@@ -104,7 +96,7 @@ const MyPage = () => {
 								delay: 0.3,
 								type: "spring",
 							}}>
-							Full Stack Software Engineer
+							Industrial Informatics Student
 						</motion.h1>
 						<motion.p
 							className="title text-md 2xl:text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem]"
@@ -114,12 +106,7 @@ const MyPage = () => {
 								delay: 0.4,
 								type: "spring",
 							}}>
-							Hi! I&rsquo;am Alvalen, A fullstack software
-							engineer specializing in modern Web Development with
-							a growing focus on Artificial Intelligence. I
-							architect scalable, production-ready engines—from
-							high-traffic Java microservices to RAG-powered SaaS
-							platforms.
+							Hi! I&rsquo;m Hanelore, a first year computer science student at Babes-Bolyai University in Reşiţa, Romania. I focus heavily on industrial informatics, mechanical engineering, and AI-driven automation tools.
 						</motion.p>
 						<motion.div
 							className="buttons flex flex-row justify-center items-center space-x-4 mt-10"
@@ -151,13 +138,10 @@ const MyPage = () => {
 							delay: 0.7,
 							type: "spring",
 						}}>
-						<div className="rounded-full h-auto w-auto max-w-[26vw] lg:px-12 grayscale hover:grayscale-0 transition-all ease duration-300">
-							<Image
-								src={Me}
-								width={400}
-								height={550}
-								placeholder="blur"
-								alt="Alvalens"
+						<div className="rounded-full h-[550px] w-[400px] lg:px-12 grayscale transition-all ease duration-300">
+							<img
+								src="/aboutme/image.png"
+								alt="Hannelore Deppner"
 								className="rounded-full w-full h-full object-cover"
 							/>
 						</div>
@@ -168,7 +152,7 @@ const MyPage = () => {
 				<div className="relative md:h-screen w-screen gap-4 flex justify-center items-center flex-col overflow-hidden">
 					<div className="z-0 mb-48 md:mb-0  md:absolute md:top-1/2  md:right-[10%] md:-translate-y-1/2">
 						<motion.div
-							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0"
+							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[60vh] w-[80vw] md:w-[30vw] grayscale"
 							initial={{
 								x: 300,
 								opacity: 0,
@@ -185,13 +169,10 @@ const MyPage = () => {
 								stiffness: 100,
 								damping: 20,
 							}}>
-							<Image
-								src={MeAbout}
-								fill
-								sizes="(max-width: 768px) 80vw, 30vw"
-								className="object-cover"
-								alt="Alvalens"
-								placeholder="blur"
+							<img
+								src="/aboutme/image.png"
+								className="object-cover w-full h-full"
+								alt="Hannelore Deppner"
 							/>
 						</motion.div>
 					</div>
@@ -258,7 +239,7 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Alvalens Setup"
+								alt="Hannelore Setup"
 								placeholder="blur"
 							/>
 						</motion.div>
@@ -329,7 +310,7 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Alvalens Setup"
+								alt="Hannelore Setup"
 								placeholder="blur"
 							/>
 						</motion.div>
@@ -367,14 +348,14 @@ const MyPage = () => {
 								delay: 0.3,
 								type: "spring",
 							}}>
-							<a href="mailto:Alvalen.shafel04@gmail.com?subject=Hello&body=Hello Alvalens,">
-								alvalen.shafel04@gmail.com
+							<a href="mailto:deppner.hannelore@gmail.com?subject=Hello&body=Hello Hannelore,">
+								deppner.hannelore@gmail.com
 							</a>
 						</motion.p>
 						{/* icons */}
 						<div className="flex justify-center items-center space-x-4">
 							<motion.a
-								href="mailto:Alvalen.shafel04@gmail.com?subject=Hello&body=Hello Alvalens,"
+								href="mailto:deppner.hannelore@gmail.com?subject=Hello&body=Hello Hannelore,"
 								aria-label="Send email"
 								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={{ y: 40, opacity: 0 }}
@@ -390,7 +371,7 @@ const MyPage = () => {
 							</motion.a>
 
 							<motion.a
-								href="https://github.com/Alvalens"
+								href="https://github.com/Deppner-Hanelore"
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="GitHub profile"
@@ -407,24 +388,7 @@ const MyPage = () => {
 								/>
 							</motion.a>
 							<motion.a
-								href="https://www.instagram.com/alvalens_/"
-								target="_blank"
-								rel="noopener noreferrer"
-								aria-label="Instagram profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
-								initial={{ opacity: 0, y: 40 }}
-								whileInView={{ opacity: 1, y: 0 }}
-								transition={{
-									y: { delay: 0.3 },
-									opacity: { delay: 0.4 },
-								}}>
-								<FontAwesomeIcon
-									icon={faInstagram}
-									className="text-3xl"
-								/>
-							</motion.a>
-							<motion.a
-								href="https://www.linkedin.com/in/alvalen-shafel-8a081a254/"
+								href="https://www.linkedin.com/in/hanelore-deppner-5032723b2"
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="LinkedIn profile"
@@ -437,23 +401,6 @@ const MyPage = () => {
 								}}>
 								<FontAwesomeIcon
 									icon={faLinkedin}
-									className="text-3xl"
-								/>
-							</motion.a>
-							<motion.a
-								href="https://discordapp.com/users/bloody#6118"
-								target="_blank"
-								rel="noopener noreferrer"
-								aria-label="Discord profile"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
-								initial={{ opacity: 0, y: 40 }}
-								whileInView={{ opacity: 1, y: 0 }}
-								transition={{
-									y: { delay: 0.5 },
-									opacity: { delay: 0.6 },
-								}}>
-								<FontAwesomeIcon
-									icon={faDiscord}
 									className="text-3xl"
 								/>
 							</motion.a>

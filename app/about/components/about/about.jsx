@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Card from "./spotify/card";
 import { motion } from "framer-motion";
-import Me1 from "@/public/image/me1.jpg";
-import Me2 from "@/public/image/me2.jpg";
-import Me3 from "@/public/image/me3.jpg";
+import Me1 from "@/public/whoami/image.png";
+import Me2 from "@/public/whoami/image copy.png";
+import Me3 from "@/public/whoami/image copy 2.png";
 import Hr from "@/components/Hr";
 
 function Title() {
@@ -111,50 +111,25 @@ export default function About() {
 						type: "spring",
 					}}>
 					<h2 className="text-2xl font-bold tracking-wider mb-3">
-						Alvalen Shafelbilyunazra
+						Hanelore Deppner
 					</h2>
-					<p className="text-gray-600 text-justify title text-lg leading-relaxed">
-						I am a{" "}
-						<span className="text-black font-medium">
-							Product-Minded Software Engineer{" "}
-						</span>
-						specialized in bridging the gap between{" "}
-						<span className="text-black font-medium">
-							Modern Web Ecosystems and Enterprise Architectures
-						</span>
-						. A Computer Science graduate from{" "}
-						<span className="text-black font-medium">
-							Universitas Negeri Malang
-						</span>
-						, my professional journey is defined by high-stakes
-						projects, ranging from robust government-scale
-						microservices to sophisticated{" "}
-						<span className="text-black font-medium">
-							RAG-powered SaaS products{" "}
-						</span>
-						designed to bring the power of Generative AI to
-						end-users.
-						<br />
-						<br />
-						Currently, I engineer large-scale enterprise systems at{" "}
-						<span className="text-black font-medium">
-							MGG Software
-						</span>
-						, ensuring strict data compliance and high availability
-						for international clients. Simultaneously, I lead the
-						technical vision as the{" "}
-						<span className="text-black font-medium">
-							CTO of Intervyou
-						</span>
-						, an AI-driven platform supported by the{" "}
-						<span className="text-black font-medium">
-							Google for Startups Cloud Program and NVIDIA
-							Inception
-						</span>
-						. I remain dedicated to delivering measurable business
-						value at the intersection of web technologies and
-						artificial intelligence.
-					</p>
+					<div className="text-gray-600 text-justify title text-lg leading-relaxed">
+						<p className="mb-4">
+							I’m someone who absolutely loves the sweet spot where physical machines meet smart, modern software! Coming from a background in mechanical systems and hands-on industrial components, I’ve completely fallen in love with automation and AI-driven tools. I genuinely enjoy diving into my work every day, especially when it involves finding new ways to make engineering faster, more reliable, and just plain cooler!
+						</p>
+						<p className="mb-4">
+							Over the past few years, I’ve had a blast building up a mix of practical and technical skills, often studying, brainstorming, and collaborating alongside a great group of friends. Here are a few things I’ve been proud to accomplish:
+						</p>
+						<ul className="list-disc pl-5 mb-4 space-y-2">
+							<li><span className="font-semibold text-black">Geeked out on Research:</span> I poured my heart into 3 major research projects focused on electrical measurement and transducers. Each one was 20+ pages, and I was thrilled to see them all graded at the highest technical standard!</li>
+							<li><span className="font-semibold text-black">Dove into AI:</span> I completed 120 hours of Applied AI training, having so much fun learning about AI-assisted coding, automation workflows, and data visualization.</li>
+							<li><span className="font-semibold text-black">Got Hands-On:</span> I earned my Level 3 vocational qualifications in mechanical engineering, which gave me a fantastic, tangible understanding of real-world hardware and industrial processes.</li>
+							<li><span className="font-semibold text-black">Learned to Code:</span> I’ve developed a solid foundation in C++, Python, and HTML, which has been incredibly rewarding.</li>
+						</ul>
+						<p>
+							I am super passionate about roles where software brings real systems to life—whether that’s in industrial automation, systems engineering, or technical software development. My ultimate goal is to help teams optimize their processes, boost reliability, and perfectly bridge the gap between mechanical hardware and digital solutions. Work is always better when you're doing it with a great team, and I love making good friends in the workplace while we solve tough problems together.
+						</p>
+					</div>
 					<Card />
 				</motion.div>
 			</div>

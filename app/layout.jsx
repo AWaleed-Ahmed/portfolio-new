@@ -24,38 +24,32 @@ const jost = Jost({
 });
 
 export const metadata = {
-	metadataBase: new URL("https://www.alvalens.my.id"),
-	title: "Alvalens | Portofolio",
+	metadataBase: new URL("https://www.hannelore.my.id"),
+	title: "Hannelore | Portofolio",
 
 	description:
-		"Alvalen, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions. Founder & CTO of Intervyou.",
+		"Hannelore Deppner, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions.",
 
-	author: "Alvalen Shafelbilyunazra",
-	siteUrl: "https://www.alvalens.my.id",
-	applicationName: "Alvalens",
+	author: "Hannelore Deppner",
+	siteUrl: "https://www.hannelore.my.id",
+	applicationName: "Hannelore Deppner",
 
 	keywords: [
-		"alvalens",
-		"alvalen",
-		"alvalen shafel",
-		"shafel",
-		"alvalen shafelbilyunazra",
-		"alvalen shafel bilyunazra",
-		"bloodfallen",
-		"alvalen porto",
-		"alvalen um",
+		"hannelore deppner",
+		"hannelore",
+		"hanne",
+		"hannelore portofolio",
 	],
 
 	openGraph: {
 		type: "website",
-		url: "https://www.alvalens.my.id",
-		title: "Alvalens | Portofolio",
-		siteName: "Alvalens | Portofolio",
-		description: "My name is Alvalens, This is my portofolio website.",
+		url: "https://www.hannelore.my.id",
+		siteName: "Hannelore | Portofolio",
+		description: "My name is Hannelore, This is my portofolio website.",
 		images: [
 			{
 				url: "/og-image-rev.png",
-				alt: "Alvalens Portofolio",
+				alt: "Hannelore Portofolio",
 				width: 1200,
 				height: 630,
 			},
@@ -66,8 +60,8 @@ export const metadata = {
 const jsonLd = {
 	"@context": "https://schema.org",
 	"@type": "Person",
-	name: "Alvalen Shafelbilyunazra",
-	url: "https://www.alvalens.my.id",
+	name: "Hannelore Deppner",
+	url: "https://www.hannelore.my.id",
 	jobTitle: "Full Stack Software Engineer",
 	worksFor: [
 		{ "@type": "Organization", name: "MGG Software" },
@@ -78,9 +72,8 @@ const jsonLd = {
 		name: "Universitas Negeri Malang",
 	},
 	sameAs: [
-		"https://github.com/Alvalens",
-		"https://www.linkedin.com/in/alvalen-shafel-8a081a254/",
-		"https://www.instagram.com/alvalens_/",
+		"https://github.com/Deppner-Hanelore",
+		"https://www.linkedin.com/in/hanelore-deppner-5032723b2",
 	],
 };
 
