@@ -7,7 +7,7 @@ import { faCommentDots, faTimes, faPaperPlane, faRobot } from "@fortawesome/free
 export default function Chat() {
 	const [isOpen, setIsOpen] = useState(false);
 	const [messages, setMessages] = useState([
-		{ sender: "bot", text: "Hi there! I'm Hanelore's digital assistant. What would you like to know about her?" }
+		{ sender: "bot", text: "Hi there! I'm Waleed's digital assistant. What would you like to know about him?" }
 	]);
 	const [inputValue, setInputValue] = useState("");
 	const messagesEndRef = useRef(null);
@@ -21,22 +21,20 @@ export default function Chat() {
 	}, [messages, isOpen]);
 
 	const predefinedQA = {
-		"who are you": "I represent Hanelore Deppner, a first-year Computer Science student at Babes-Bolyai University with a perfect 4.00 CGPA! She specializes in Industrial Informatics and Mechanical Engineering.",
-		"skills": "Hanelore has a strong foundation in C++, Python, HTML, Industrial Automation, Mechanical Engineering (Level 3), and AI-driven workflows.",
-		"contact": "You can reach Hanelore at deppner.hannelore@gmail.com, or check out her LinkedIn and GitHub profiles linked on this site.",
-		"experience": "Hanelore is currently a full-time student and the Founder of StrataLayer SRL. She recently won a Gold Medal in the County Olympics for Religious Studies!",
-        "projects": "Hanelore has worked on StrataLayer (a telemetry optimization gateway) and a YouTube Music MP3 Downloader extension, among others. Check out the Projects page for more!",
+		"who are you": "I represent Abdullah Waleed Ahmed, a Software Engineering student at NUST (CGPA 3.55) in Islamabad. He's a GSoC core contributor at BRL-CAD working on Python bindings for solid modeling.",
+		"skills": "Waleed works with C++, Python, JavaScript, C, Java, C#, Dart, and SQL. Frameworks include React, Next.js, Node.js, Express, Angular, Flutter, and TailwindCSS. He also specializes in ABI/C-Bridge translation and systems architecture.",
+		"contact": "You can reach Waleed at iwaleedahmed05@gmail.com, +92-333-5946311, or github.com/AWaleed-Ahmed. He's based in Islamabad, Pakistan.",
+		"experience": "Waleed is a GSoC Core Contributor at BRL-CAD (May 2026–Present), architecting Python bindings via a C Bridge. He also interned at Arcana Info as a Web Development Intern, shipping 15+ responsive pages and 100+ service package integrations.",
+		"projects": "Check out Pitchside Pulse (World Cup companion app), kobiOS (mini OS kernel simulator), EveManagement (DevCon '26 winner), Crime Analysis & Prediction, and his BRL-CAD/MOOSE open-source work!",
 		"default": "I'm just a simple frontend bot, so I might not understand everything! Try asking about 'skills', 'experience', 'projects', or 'contact'."
 	};
 
 	const handleSend = (text) => {
 		if (!text.trim()) return;
 
-		// Add user message
 		setMessages((prev) => [...prev, { sender: "user", text }]);
 		setInputValue("");
 
-		// Simple keyword matching
 		const lowerText = text.toLowerCase();
 		let botResponse = predefinedQA.default;
 
@@ -44,15 +42,14 @@ export default function Chat() {
 			botResponse = predefinedQA["who are you"];
 		} else if (lowerText.includes("skill") || lowerText.includes("tech") || lowerText.includes("stack")) {
 			botResponse = predefinedQA.skills;
-		} else if (lowerText.includes("contact") || lowerText.includes("email") || lowerText.includes("hire") || lowerText.includes("reach")) {
+		} else if (lowerText.includes("contact") || lowerText.includes("email") || lowerText.includes("hire") || lowerText.includes("reach") || lowerText.includes("phone")) {
 			botResponse = predefinedQA.contact;
-		} else if (lowerText.includes("experience") || lowerText.includes("work") || lowerText.includes("job")) {
+		} else if (lowerText.includes("experience") || lowerText.includes("work") || lowerText.includes("job") || lowerText.includes("gsoc") || lowerText.includes("intern")) {
 			botResponse = predefinedQA.experience;
 		} else if (lowerText.includes("project") || lowerText.includes("portfolio")) {
-            botResponse = predefinedQA.projects;
-        }
+			botResponse = predefinedQA.projects;
+		}
 
-		// Simulate small delay
 		setTimeout(() => {
 			setMessages((prev) => [...prev, { sender: "bot", text: botResponse }]);
 		}, 600);
@@ -74,74 +71,61 @@ export default function Chat() {
 						<div className="bg-black text-white p-4 flex justify-between items-center">
 							<div className="flex items-center gap-3">
 								<FontAwesomeIcon icon={faRobot} className="text-xl" />
-								<h3 className="font-semibold tracking-wide">Hanelore&apos;s Assistant</h3>
+								<h3 className="font-semibold tracking-wide">Waleed&apos;s Assistant</h3>
 							</div>
 							<button onClick={() => setIsOpen(false)} className="hover:text-gray-300 transition-colors">
 								<FontAwesomeIcon icon={faTimes} className="text-xl" />
 							</button>
 						</div>
 
-						{/* Messages Area */}
-						<div className="flex-1 p-4 overflow-y-auto flex flex-col gap-3">
+						{/* Messages */}
+						<div className="flex-1 overflow-y-auto p-4 space-y-4">
 							{messages.map((msg, idx) => (
 								<div
 									key={idx}
-									className={`max-w-[85%] p-3 rounded-2xl text-sm leading-relaxed ${
-										msg.sender === "user"
-											? "bg-black text-white self-end rounded-tr-sm"
-											: "bg-gray-100 text-gray-800 self-start border border-gray-200 rounded-tl-sm shadow-sm"
-									}`}
+									className={`flex ${msg.sender === "user" ? "justify-end" : "justify-start"}`}
 								>
-									{msg.text}
+									<div
+										className={`max-w-[80%] p-3 rounded-2xl text-sm ${
+											msg.sender === "user"
+												? "bg-black text-white rounded-br-none"
+												: "bg-gray-100 text-gray-800 rounded-bl-none"
+										}`}
+									>
+										{msg.text}
+									</div>
 								</div>
 							))}
 							<div ref={messagesEndRef} />
 						</div>
 
-						{/* Quick Prompts (optional) */}
-						{messages.length === 1 && (
-							<div className="px-4 pb-2 flex flex-wrap gap-2">
-								{["Skills", "Experience", "Contact"].map((prompt) => (
-									<button
-										key={prompt}
-										onClick={() => handleSend(prompt)}
-										className="bg-gray-100 hover:bg-gray-200 border border-gray-300 text-gray-700 text-xs px-3 py-1.5 rounded-full transition-colors shadow-sm"
-									>
-										{prompt}
-									</button>
-								))}
-							</div>
-						)}
-
-						{/* Input Area */}
-						<div className="p-3 border-t border-gray-200 bg-white/90 flex items-center gap-2">
+						{/* Input */}
+						<div className="p-3 border-t border-gray-200 bg-white/50 flex gap-2">
 							<input
 								type="text"
 								value={inputValue}
 								onChange={(e) => setInputValue(e.target.value)}
 								onKeyDown={(e) => e.key === "Enter" && handleSend(inputValue)}
-								placeholder="Ask me something..."
-								className="flex-1 bg-gray-100 border-none rounded-full px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-black/20"
+								placeholder="Ask about skills, projects..."
+								className="flex-1 bg-transparent border border-gray-300 rounded-full px-4 py-2 text-sm focus:outline-none focus:border-black"
 							/>
 							<button
 								onClick={() => handleSend(inputValue)}
-								className="bg-black text-white w-9 h-9 rounded-full flex items-center justify-center hover:bg-gray-800 transition-colors"
+								className="bg-black text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-gray-800 transition-colors"
 							>
-								<FontAwesomeIcon icon={faPaperPlane} className="text-sm" />
+								<FontAwesomeIcon icon={faPaperPlane} />
 							</button>
 						</div>
 					</motion.div>
 				)}
 			</AnimatePresence>
 
-			{/* Floating Button */}
+			{/* Toggle Button */}
 			<motion.button
-				whileHover={{ scale: 1.05 }}
-				whileTap={{ scale: 0.95 }}
+				whileHover={{ scale: 1.1 }}
+				whileTap={{ scale: 0.9 }}
 				onClick={() => setIsOpen(!isOpen)}
-				className={`w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-white transition-colors z-50 ${
-					isOpen ? "bg-red-500 hover:bg-red-600" : "bg-black hover:bg-gray-800"
-				}`}
+				className="bg-black text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center hover:bg-gray-800 transition-colors"
 			>
 				<FontAwesomeIcon icon={isOpen ? faTimes : faCommentDots} className="text-2xl" />
 			</motion.button>

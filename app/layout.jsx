@@ -24,32 +24,36 @@ const jost = Jost({
 });
 
 export const metadata = {
-	metadataBase: new URL("https://www.hannelore.my.id"),
-	title: "Hannelore | Portofolio",
+	metadataBase: new URL("https://github.com/AWaleed-Ahmed"),
+	title: "Waleed | Portfolio",
 
 	description:
-		"Hannelore Deppner, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions.",
+		"Abdullah Waleed Ahmed — Software Engineering student at NUST, GSoC contributor at BRL-CAD, building systems, web apps, and open-source tooling.",
 
-	author: "Hannelore Deppner",
-	siteUrl: "https://www.hannelore.my.id",
-	applicationName: "Hannelore Deppner",
+	author: "Abdullah Waleed Ahmed",
+	siteUrl: "https://github.com/AWaleed-Ahmed",
+	applicationName: "Abdullah Waleed Ahmed",
 
 	keywords: [
-		"hannelore deppner",
-		"hannelore",
-		"hanne",
-		"hannelore portofolio",
+		"abdullah waleed ahmed",
+		"waleed ahmed",
+		"nust",
+		"brl-cad",
+		"gsoc",
+		"software engineer pakistan",
+		"waleed portfolio",
 	],
 
 	openGraph: {
 		type: "website",
-		url: "https://www.hannelore.my.id",
-		siteName: "Hannelore | Portofolio",
-		description: "My name is Hannelore, This is my portofolio website.",
+		url: "https://github.com/AWaleed-Ahmed",
+		siteName: "Waleed | Portfolio",
+		description:
+			"Abdullah Waleed Ahmed — Software Engineering student at NUST and GSoC contributor.",
 		images: [
 			{
-				url: "/og-image-rev.png",
-				alt: "Hannelore Portofolio",
+				url: "/og-image-square.png",
+				alt: "Waleed Portfolio",
 				width: 1200,
 				height: 630,
 			},
@@ -60,21 +64,23 @@ export const metadata = {
 const jsonLd = {
 	"@context": "https://schema.org",
 	"@type": "Person",
-	name: "Hannelore Deppner",
-	url: "https://www.hannelore.my.id",
-	jobTitle: "Full Stack Software Engineer",
+	name: "Abdullah Waleed Ahmed",
+	url: "https://github.com/AWaleed-Ahmed",
+	jobTitle: "Software Engineering Student",
 	worksFor: [
-		{ "@type": "Organization", name: "MGG Software" },
-		{ "@type": "Organization", name: "Intervyou" },
+		{ "@type": "Organization", name: "BRL-CAD (Google Summer of Code)" },
 	],
 	alumniOf: {
 		"@type": "CollegeOrUniversity",
-		name: "Universitas Negeri Malang",
+		name: "National University of Sciences and Technology (NUST)",
 	},
-	sameAs: [
-		"https://github.com/Deppner-Hanelore",
-		"https://www.linkedin.com/in/hanelore-deppner-5032723b2",
-	],
+	sameAs: ["https://github.com/AWaleed-Ahmed"],
+	email: "iwaleedahmed05@gmail.com",
+	address: {
+		"@type": "PostalAddress",
+		addressLocality: "Islamabad",
+		addressCountry: "Pakistan",
+	},
 };
 
 export default function RootLayout({ children }) {

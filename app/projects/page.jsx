@@ -43,7 +43,7 @@ export default function Page() {
 							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
 							<Image
 								src={ProjectAll}
-								alt="Hannelore"
+								alt="Waleed Projects"
 								fill
 								placeholder="blur"
 								className="object-cover"
@@ -84,7 +84,8 @@ export default function Page() {
 						<h1 className="text-3xl font-bold mt-3">Hightlight</h1>
 					</div>
 				</div>
-				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-10">
+				{/* BRL-CAD / MOOSE */}
+				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-16">
 					<div className="flex justify-center items-start flex-col mb-5 ">
 						<div className="images relative w-full  aspect-square">
 							<div className="absolute top-28 left-10 h-[40%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150 z-10">
@@ -97,13 +98,13 @@ export default function Page() {
 									}}
 									className="relative w-full h-full shadow-lg">
 									<img
-										src="/image/strata/image.png"
-										alt="StrataLayer"
+										src="/image/brlcad-moose/1.png"
+										alt="BRL-CAD Archer wireframe"
 										className="w-full h-full object-cover rounded-lg"
 									/>
 								</motion.div>
 							</div>
-							<div className="absolute top-10 right-28 h-[30%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
+							<div className="absolute top-10 right-28 h-[30%]  aspect-square grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
 								<motion.div
 									initial={{
 										opacity: 0,
@@ -118,9 +119,9 @@ export default function Page() {
 									transition={{ delay: 0.3 }}
 									className="relative w-full h-full shadow-lg ">
 									<img
-										src="/image/strata/image%20copy%202.png"
-										alt="StrataLayer"
-										className="w-full h-full object-cover rounded-lg"
+										src="/image/brlcad-moose/2.png"
+										alt="MOOSE logo"
+										className="w-full h-full object-cover rounded-lg bg-black"
 									/>
 								</motion.div>
 							</div>
@@ -141,8 +142,8 @@ export default function Page() {
 									}}
 									className="relative w-full h-full shadow-lg">
 									<img
-										src="/image/strata/image%20copy%203.png"
-										alt="StrataLayer"
+										src="/image/brlcad-moose/3.png"
+										alt="BRL-CAD Archer solid model"
 										className="w-full h-full object-cover rounded-lg"
 									/>
 								</motion.div>
@@ -164,19 +165,122 @@ export default function Page() {
 							type: "spring",
 						}}>
 						<h2 className="text-2xl font-bold tracking-wider mb-3">
-							StrataLayer Systems
+							BRL-CAD / MOOSE
 						</h2>
 						<p className="text-gray-600 text-justify title text-lg">
-							<strong>Core Gateway Engine</strong> - Zero-egress telemetry minimization. 
-							Cut telemetry bloat before it leaves the edge. StrataLayer compresses noisy JSON telemetry, 
-							measures the savings, and shows the result in a clean operational dashboard. 
-							It simulates an edge gateway that accepts telemetry, normalizes the payload, gzips it, 
-							and returns compression metrics for DevOps and FinOps teams.
+							<strong>Core C interface for the MOOSE engine</strong> — Authored
+							and merged upstream pull requests designing a stable C ABI boundary
+							over BRL-CAD&apos;s C++ solid modeling internals. Enables
+							cross-language compilation and broader language-binding support,
+							including the Python bindings work from GSoC.
 						</p>{" "}
 						<div className="mt-3">
 							<Button variation="primary">
 								<a
-									href="https://github.com/Deppner-Hanelore/stratalayer"
+									href="https://github.com/BRL-CAD/MOOSE"
+									target="_blank"
+									rel="noopener noreferrer">
+									Source
+								</a>
+							</Button>
+						</div>
+					</motion.div>
+				</div>
+				{/* Pitchside Pulse */}
+				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-10">
+					<div className="flex justify-center items-start flex-col mb-5 ">
+						<div className="images relative w-full  aspect-square">
+							<div className="absolute top-28 left-10 h-[40%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150 z-10">
+								<motion.div
+									initial={{ opacity: 0, scale: 0.5, x: 100 }}
+									whileInView={{
+										opacity: 1,
+										scale: 1,
+										x: 0,
+									}}
+									className="relative w-full h-full shadow-lg">
+									<img
+										src="/image/pitchside/1.png"
+										alt="Pitchside Pulse"
+										className="w-full h-full object-cover rounded-lg"
+									/>
+								</motion.div>
+							</div>
+							<div className="absolute top-10 right-28 h-[30%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
+								<motion.div
+									initial={{
+										opacity: 0,
+										scale: 0.5,
+										x: -100,
+									}}
+									whileInView={{
+										opacity: 1,
+										scale: 1,
+										x: 0,
+									}}
+									transition={{ delay: 0.3 }}
+									className="relative w-full h-full shadow-lg ">
+									<img
+										src="/image/pitchside/2.png"
+										alt="Pitchside Pulse match view"
+										className="w-full h-full object-cover rounded-lg"
+									/>
+								</motion.div>
+							</div>
+							<div className="absolute bottom-10 md:bottom-26 right-20 h-[35%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
+								<motion.div
+									initial={{
+										opacity: 0,
+										scale: 0.5,
+										x: -100,
+									}}
+									whileInView={{
+										opacity: 1,
+										scale: 1,
+										x: 0,
+									}}
+									transition={{
+										delay: 0.5,
+									}}
+									className="relative w-full h-full shadow-lg">
+									<img
+										src="/image/pitchside/3.png"
+										alt="Pitchside Pulse Fan IQ shop"
+										className="w-full h-full object-cover rounded-lg"
+									/>
+								</motion.div>
+							</div>
+						</div>
+					</div>
+					<motion.div
+						className="flex justify-center items-start flex-col mb-5 md:px-10"
+						initial={{
+							opacity: 0,
+							x: 200,
+						}}
+						whileInView={{
+							opacity: 1,
+							x: 0,
+						}}
+						transition={{
+							delay: 0.5,
+							type: "spring",
+						}}>
+						<h2 className="text-2xl font-bold tracking-wider mb-3">
+							Pitchside Pulse
+						</h2>
+						<p className="text-gray-600 text-justify title text-lg">
+							<strong>Real-time World Cup companion</strong> — Turns live TxLINE
+							match feeds into an interactive fan experience with momentum tracking
+							and a Shock Index for key match moments. Built Fan IQ (30-second
+							live-prediction game + global leaderboard), a Telegram alert bot on
+							AWS Lambda, and Solana micropayments for a premium Matchday Pass
+							with Privy auth.
+						</p>{" "}
+						<div className="mt-3">
+							<Button variation="primary">
+								<a
+									href="https://github.com/MuhammadAashirAslam/PitchSidePulse"
 									target="_blank"
 									rel="noopener noreferrer">
 									Source
@@ -184,7 +288,7 @@ export default function Page() {
 							</Button>
 							<Button variation="secondary">
 								<a
-									href="https://stratalayer.vercel.app/"
+									href="https://pitchsidepulse.vercel.app/"
 									target="_blank"
 									rel="noopener noreferrer">
 									Preview

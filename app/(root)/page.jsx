@@ -1,5 +1,5 @@
-// Copyright (C) 2025 Hannelore Deppner
-// This file is part of hanne-port.
+// Copyright (C) 2026 Abdullah Waleed Ahmed
+// This file is part of waleed-portfolio.
 // Licensed under the GNU GPL v3.0. See LICENSE for details.
 
 "use client";
@@ -16,8 +16,7 @@ import ProjectAll from "@/public/image/projects.png";
 // icons
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
-import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
 
 function ScrollIndicator() {
 	const { activeIndex } = useFullPage();
@@ -74,7 +73,7 @@ const MyPage = () => {
 								<img
 								src="/aboutme/image.png"
 									className="rounded-full w-full h-full object-cover"
-									alt="Hannelore Deppner"
+									alt="Abdullah Waleed Ahmed"
 								/>
 							</div>
 						</div>
@@ -86,7 +85,7 @@ const MyPage = () => {
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Hanelore Deppner
+							Abdullah Waleed Ahmed
 						</motion.h3>
 						<motion.h1
 							className="text-black text-4xl md:text-6xl lg:text-6xl 2xl:text-8xl font-bold my-2 md:my-5"
@@ -96,7 +95,7 @@ const MyPage = () => {
 								delay: 0.3,
 								type: "spring",
 							}}>
-							Industrial Informatics Student
+							Software Engineering Student
 						</motion.h1>
 						<motion.p
 							className="title text-md 2xl:text-xl mt-4 tracking-wider text-gray-500 leading-[1.7rem]"
@@ -106,7 +105,9 @@ const MyPage = () => {
 								delay: 0.4,
 								type: "spring",
 							}}>
-							Hi! I&rsquo;m Hanelore, a first year computer science student at Babes-Bolyai University in Reşiţa, Romania. I focus heavily on industrial informatics, mechanical engineering, and AI-driven automation tools.
+							Hi! I&rsquo;m Waleed, a Software Engineering student at NUST in Islamabad.
+							I build systems software, open-source bindings, and full-stack products —
+							currently a GSoC core contributor at BRL-CAD.
 						</motion.p>
 						<motion.div
 							className="buttons flex flex-row justify-center items-center space-x-4 mt-10"
@@ -141,7 +142,7 @@ const MyPage = () => {
 						<div className="rounded-full h-[550px] w-[400px] lg:px-12 grayscale transition-all ease duration-300">
 							<img
 								src="/aboutme/image.png"
-								alt="Hannelore Deppner"
+								alt="Abdullah Waleed Ahmed"
 								className="rounded-full w-full h-full object-cover"
 							/>
 						</div>
@@ -172,7 +173,7 @@ const MyPage = () => {
 							<img
 								src="/aboutme/image.png"
 								className="object-cover w-full h-full"
-								alt="Hannelore Deppner"
+								alt="Abdullah Waleed Ahmed"
 							/>
 						</motion.div>
 					</div>
@@ -196,7 +197,7 @@ const MyPage = () => {
 								delay: 0.2,
 								type: "spring",
 							}}>
-							A brief introduction my journey as a software
+							A brief introduction to my journey as a software
 							engineer.
 						</motion.p>
 						<motion.div
@@ -239,7 +240,7 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Hannelore Setup"
+								alt="Projects"
 								placeholder="blur"
 							/>
 						</motion.div>
@@ -264,7 +265,7 @@ const MyPage = () => {
 								delay: 0.2,
 								type: "spring",
 							}}>
-							Selected works that I&apos;ve built over the years.
+							Selected works that I&apos;ve built over the years
 							<span className="bg-transparent md:bg-gray-100 bg-opacity-50 xl:bg-transparent">
 								{" "}
 								and currently working on.
@@ -310,7 +311,7 @@ const MyPage = () => {
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
-								alt="Hannelore Setup"
+								alt="Workspace"
 								placeholder="blur"
 							/>
 						</motion.div>
@@ -348,14 +349,14 @@ const MyPage = () => {
 								delay: 0.3,
 								type: "spring",
 							}}>
-							<a href="mailto:deppner.hannelore@gmail.com?subject=Hello&body=Hello Hannelore,">
-								deppner.hannelore@gmail.com
+							<a href="mailto:iwaleedahmed05@gmail.com?subject=Hello&body=Hello Waleed,">
+								iwaleedahmed05@gmail.com
 							</a>
 						</motion.p>
 						{/* icons */}
 						<div className="flex justify-center items-center space-x-4">
 							<motion.a
-								href="mailto:deppner.hannelore@gmail.com?subject=Hello&body=Hello Hannelore,"
+								href="mailto:iwaleedahmed05@gmail.com?subject=Hello&body=Hello Waleed,"
 								aria-label="Send email"
 								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={{ y: 40, opacity: 0 }}
@@ -371,7 +372,7 @@ const MyPage = () => {
 							</motion.a>
 
 							<motion.a
-								href="https://github.com/Deppner-Hanelore"
+								href="https://github.com/AWaleed-Ahmed"
 								target="_blank"
 								rel="noopener noreferrer"
 								aria-label="GitHub profile"
@@ -388,10 +389,8 @@ const MyPage = () => {
 								/>
 							</motion.a>
 							<motion.a
-								href="https://www.linkedin.com/in/hanelore-deppner-5032723b2"
-								target="_blank"
-								rel="noopener noreferrer"
-								aria-label="LinkedIn profile"
+								href="tel:+923335946311"
+								aria-label="Phone number"
 								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
 								initial={{ opacity: 0, y: 40 }}
 								whileInView={{ opacity: 1, y: 0 }}
@@ -400,8 +399,8 @@ const MyPage = () => {
 									opacity: { delay: 0.5 },
 								}}>
 								<FontAwesomeIcon
-									icon={faLinkedin}
-									className="text-3xl"
+									icon={faPhone}
+									className="text-2xl"
 								/>
 							</motion.a>
 						</div>

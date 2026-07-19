@@ -2,43 +2,124 @@
   "Projects": [
     {
       "show": true,
-      "title": "BRL-CAD Python Bindings",
+      "title": "Pitchside Pulse",
       "desc": [
-        "Worked on developing Python bindings for the BRL-CAD open source solid modeling system. This project bridged the core C/C++ libraries of BRL-CAD with Python, making it accessible for modern scripting and automation workflows.",
-        "The project required deep understanding of low-level systems programming, memory management, and cross-language interoperability."
+        "Real-time World Cup companion app that turns live TxLINE match feeds into an interactive fan experience with live momentum tracking and a Shock Index for key match moments.",
+        "Designed Fan IQ, a 30-second live-prediction game with a global leaderboard, plus a Telegram alert bot on AWS Lambda (EventBridge, SQS, DynamoDB) for goal, card, and odds-swing alerts with AI-generated commentary.",
+        "Integrated Solana-based micropayments for a premium Matchday Pass tier and Privy multi-method authentication (Google, email, wallet)."
       ],
-      "year": "2023",
-      "preview": "",
-      "code": "",
-      "thumbnail": "",
-      "images": [],
+      "year": "2026",
+      "preview": "https://pitchsidepulse.vercel.app/",
+      "code": "https://github.com/MuhammadAashirAslam/PitchSidePulse",
+      "thumbnail": "/image/pitchside/1.png",
+      "images": [
+        "/image/pitchside/1.png",
+        "/image/pitchside/2.png",
+        "/image/pitchside/3.png"
+      ],
       "tech": [
-        "C++",
-        "C",
-        "Python"
+        "Next.js",
+        "Supabase",
+        "AWS Lambda",
+        "TxLINE",
+        "Solana"
       ],
-      "slug": "brl-cad",
-      "category": [9]
+      "slug": "pitchside-pulse",
+      "category": [1]
     },
     {
       "show": true,
-      "title": "YT Music MP3 Downloader",
+      "title": "kobiOS",
       "desc": [
-        "A Firefox browser extension that adds a persistent 'Download MP3' button to the YouTube Music web interface.",
-        "It downloads the currently playing track directly from the source and converts it to a high-quality 320kbps .mp3 file on your machine using a local PowerShell server bridge."
+        "User-space mini OS kernel simulator built in TypeScript + React + Vite, presented through a desktop-style UI — CS-330 Operating Systems CEP at NUST SEECS.",
+        "Models process/thread management, CPU scheduling (FCFS, Round-Robin, Priority RR with aging, SRJF), synchronization (mutex, semaphore, Producer-Consumer, RAG deadlock detection), and paging-based virtual memory with FIFO, LRU, Optimal, and Clock replacement.",
+        "Includes a built-in Experiments window that compares scheduling algorithms across CPU-bound, I/O-bound, and mixed workloads with metrics tables and bar charts."
       ],
       "year": "2026",
       "preview": "",
-      "code": "https://github.com/Deppner-Hanelore/yt-ext",
-      "thumbnail": "/image/yt-ext/image.png",
-      "images": [],
-      "tech": [
-        "JavaScript",
-        "PowerShell",
-        "Browser Extension"
+      "code": "https://github.com/AmazingDude/kobiOS",
+      "thumbnail": "/image/kobios/1.png",
+      "images": [
+        "/image/kobios/1.png"
       ],
-      "slug": "yt-ext",
+      "tech": [
+        "TypeScript",
+        "React",
+        "Vite"
+      ],
+      "slug": "kobios",
       "category": [1]
+    },
+    {
+      "show": true,
+      "title": "EveManagement",
+      "desc": [
+        "Accessible event management platform integrating real-time speech and AI hand-gesture recognition — 1st place at DevCon '26 Hackathon.",
+        "Architected a clean API layer between an Express.js backend and a decoupled React/Next.js frontend, deployed production-ready to Vercel."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "",
+      "thumbnail": "/image/evemanagement/1.png",
+      "images": [
+        "/image/evemanagement/1.png"
+      ],
+      "tech": [
+        "Next.js",
+        "Express.js",
+        "Web Speech API",
+        "OpenCV",
+        "Python"
+      ],
+      "slug": "evemanagement",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "Crime Analysis & Prediction",
+      "desc": [
+        "Acquired and curated real-world judicial crime data through formal coordination with the High Courts of Pakistan, converting unstructured records into normalized datasets.",
+        "Designed a MySQL geo-clustering pipeline to flag high-risk regions, then built and validated a linear regression model to forecast regional crime trends."
+      ],
+      "year": "2025",
+      "preview": "",
+      "code": "https://github.com/AmazingDude/crime-pattern-analysis",
+      "thumbnail": "/image/crime-analysis/1.png",
+      "images": [
+        "/image/crime-analysis/1.png"
+      ],
+      "tech": [
+        "React.js",
+        "Node.js",
+        "MySQL",
+        "Linear Regression"
+      ],
+      "slug": "crime-analysis",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "BRL-CAD / MOOSE",
+      "desc": [
+        "Authored and merged multiple upstream pull requests designing and implementing the core C interface layer for the MOOSE engine.",
+        "Exposed low-level C++ engine features through a stable C ABI boundary, enabling cross-language compilation and broader language-binding support."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "https://github.com/BRL-CAD/MOOSE",
+      "thumbnail": "/image/brlcad-moose/1.png",
+      "images": [
+        "/image/brlcad-moose/1.png",
+        "/image/brlcad-moose/2.png",
+        "/image/brlcad-moose/3.png"
+      ],
+      "tech": [
+        "C",
+        "C++",
+        "API Design"
+      ],
+      "slug": "brl-cad-moose",
+      "category": [9]
     }
   ]
 }

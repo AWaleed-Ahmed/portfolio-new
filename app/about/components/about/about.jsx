@@ -35,7 +35,7 @@ export default function About() {
 								className="relative w-full h-full">
 								<Image
 									src={Me1}
-									alt="Alvalens"
+									alt="Abdullah Waleed Ahmed"
 									fill
 									sizes="(max-width: 768px) 80vw, 40vw"
 									className="object-cover"
@@ -59,7 +59,7 @@ export default function About() {
 								className="relative w-full h-full">
 								<Image
 									src={Me2}
-									alt="Alvalens"
+									alt="Abdullah Waleed Ahmed"
 									fill
 									sizes="(max-width: 768px) 60vw, 25vw"
 									className="object-cover"
@@ -85,7 +85,7 @@ export default function About() {
 								className="relative w-full h-full">
 								<Image
 									src={Me3}
-									alt="Alvalens"
+									alt="Abdullah Waleed Ahmed"
 									fill
 									sizes="(max-width: 768px) 80vw, 35vw"
 									className="object-cover"
@@ -111,23 +111,29 @@ export default function About() {
 						type: "spring",
 					}}>
 					<h2 className="text-2xl font-bold tracking-wider mb-3">
-						Hanelore Deppner
+						Abdullah Waleed Ahmed
 					</h2>
 					<div className="text-gray-600 text-justify title text-lg leading-relaxed">
 						<p className="mb-4">
-							I’m someone who absolutely loves the sweet spot where physical machines meet smart, modern software! Coming from a background in mechanical systems and hands-on industrial components, I’ve completely fallen in love with automation and AI-driven tools. I genuinely enjoy diving into my work every day, especially when it involves finding new ways to make engineering faster, more reliable, and just plain cooler!
+							I&apos;m a Software Engineering student at NUST who loves working at the
+							boundary between systems software and modern product engineering.
+							Whether it&apos;s exposing a C++ solid modeling engine to Python, or
+							shipping real-time web apps with Next.js and AWS, I care about clean
+							abstractions that actually hold up in production.
 						</p>
 						<p className="mb-4">
-							Over the past few years, I’ve had a blast building up a mix of practical and technical skills, often studying, brainstorming, and collaborating alongside a great group of friends. Here are a few things I’ve been proud to accomplish:
+							A few things I&apos;m proud of so far:
 						</p>
 						<ul className="list-disc pl-5 mb-4 space-y-2">
-							<li><span className="font-semibold text-black">Geeked out on Research:</span> I poured my heart into 3 major research projects focused on electrical measurement and transducers. Each one was 20+ pages, and I was thrilled to see them all graded at the highest technical standard!</li>
-							<li><span className="font-semibold text-black">Dove into AI:</span> I completed 120 hours of Applied AI training, having so much fun learning about AI-assisted coding, automation workflows, and data visualization.</li>
-							<li><span className="font-semibold text-black">Got Hands-On:</span> I earned my Level 3 vocational qualifications in mechanical engineering, which gave me a fantastic, tangible understanding of real-world hardware and industrial processes.</li>
-							<li><span className="font-semibold text-black">Learned to Code:</span> I’ve developed a solid foundation in C++, Python, and HTML, which has been incredibly rewarding.</li>
+							<li><span className="font-semibold text-black">GSoC at BRL-CAD:</span> Architecting a 3-layer Python binding infrastructure with a custom C Bridge — bringing BRL-CAD&apos;s solid modeling engine to Python developers for the first time.</li>
+							<li><span className="font-semibold text-black">Open Source:</span> Merged upstream PRs on BRL-CAD/MOOSE designing the core C ABI layer for cross-language bindings.</li>
+							<li><span className="font-semibold text-black">Hackathons:</span> Led EveManagement as Technical Lead to 1st place at DevCon &apos;26, integrating speech and AI hand-gesture recognition.</li>
+							<li><span className="font-semibold text-black">Full-Stack Shipping:</span> Built Pitchside Pulse (live World Cup companion), kobiOS (mini OS kernel simulator), and a crime analysis system using real High Court data from Pakistan.</li>
 						</ul>
 						<p>
-							I am super passionate about roles where software brings real systems to life—whether that’s in industrial automation, systems engineering, or technical software development. My ultimate goal is to help teams optimize their processes, boost reliability, and perfectly bridge the gap between mechanical hardware and digital solutions. Work is always better when you&apos;re doing it with a great team, and I love making good friends in the workplace while we solve tough problems together.
+							I&apos;m based in Islamabad and always open to interesting systems,
+							open-source, and product engineering work. If you&apos;re building
+							something ambitious, let&apos;s talk.
 						</p>
 					</div>
 					<Card />

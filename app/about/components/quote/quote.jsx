@@ -28,8 +28,8 @@ function Wrapper({ children }) {
 }
 
 export default function Quote() {
-	const text1 = `"I'm a first year computer science student and`.split(" ");
-	const text2 = `my mission in life is to make life easier the best I can"`.split(" ");
+	const text1 = `"I build at the boundary between systems`.split(" ");
+	const text2 = `software and products that people actually use"`.split(" ");
 	const [ref, isIntersecting] = useIntersectionObserver();
 
 	return (

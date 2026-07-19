@@ -43,20 +43,36 @@ export default function Education() {
 	const [isExpanded, setIsExpanded] = useState(false);
 
 	const achievementsByYear = {
-		2025: [
+		2026: [
 			{
 				icon: faTrophy,
-				title: "Founder",
-				subtitle: "StrataLayer SRL",
-				date: "2025",
-				color: "from-blue-500 to-purple-600",
+				title: "1st Place — DevCon '26 Hackathon",
+				subtitle: "EveManagement — Technical Lead",
+				date: "Feb 2026",
+				color: "from-yellow-400 to-orange-500",
+			},
+			{
+				icon: faAward,
+				title: "Google Summer of Code",
+				subtitle: "BRL-CAD — Python Bindings Engine",
+				date: "May 2026",
+				color: "from-blue-500 to-cyan-600",
 			},
 			{
 				icon: faMedal,
-				title: "1st place (Gold Medal)",
-				subtitle: "County Olympics in Religious Studies",
-				date: "2025",
-				color: "from-yellow-400 to-orange-500",
+				title: "Open Source Contributor",
+				subtitle: "BRL-CAD / MOOSE — C ABI Layer",
+				date: "2026",
+				color: "from-emerald-500 to-teal-600",
+			},
+		],
+		2025: [
+			{
+				icon: faGraduationCap,
+				title: "Web Development Intern",
+				subtitle: "Arcana Info — Islamabad",
+				date: "Jun–Jul 2025",
+				color: "from-indigo-500 to-blue-600",
 			},
 		],
 	};
@@ -99,14 +115,14 @@ export default function Education() {
 						whileInView={{ opacity: 1, x: 0 }}
 						transition={{ duration: 0.8, delay: 0.2 }}>
 						<div className="font-medium text-lg mb-4">
-							2025 - 2029
+							Aug 2024 – Present
 						</div>
 						<div>
 							<h2 className="font-semibold text-xl">
-								Babes-Bolyai University
+								National University of Sciences and Technology (NUST)
 							</h2>
 							<h3 className="text-md font-normal mb-3">
-								Bachelor of Science - BS, Computer Science
+								B.S. Software Engineering — CGPA: 3.55/4.00
 							</h3>
 							<div className="gap-4 mb-4 flex items-stretch md:h-[300px] xl:h-[400px]">
 								<div className="flex-[1] transition-all duration-300 ease-in-out hover:flex-[3] group">
@@ -141,23 +157,31 @@ export default function Education() {
 								<p className="text-gray-600 text-justify title text-lg">
 									I am a{" "}
 									<span className="text-black font-medium">
-										first year Computer Science student
+										Software Engineering student
 									</span>{" "}
 									at{" "}
 									<span className="text-black font-medium">
-										Babes-Bolyai University
+										NUST SEECS
 									</span>
-									, currently maintaining a perfect{" "}
+									{" "}in Islamabad, currently maintaining a{" "}
 									<span className="text-black font-medium">
-										CGPA of 4.00
-									</span>{". "}
-									My academic journey is defined by a balance of rigorous
-									technical research and hands-on mechanical engineering.
+										CGPA of 3.55/4.00
+									</span>{" "}
+									(current SGPA: 3.91). Coursework includes DSA, OOP, Computer
+									Systems, OS Architecture, DBMS, Machine Learning, and Systems
+									Programming. Previously completed FSc Pre-Engineering at F.G.
+									Sir Syed College (871/1100).
 								</p>
 							</div>
 							<div className="flex flex-wrap gap-2 mt-4 text-sm">
 								<div className="bg-gray-300 text-black px-2 py-1 rounded-2xl">
-									CGPA: 4.00
+									CGPA: 3.55/4.00
+								</div>
+								<div className="bg-gray-300 text-black px-2 py-1 rounded-2xl">
+									SGPA: 3.91/4.00
+								</div>
+								<div className="bg-gray-300 text-black px-2 py-1 rounded-2xl">
+									Islamabad, Pakistan
 								</div>
 							</div>
 						</div>

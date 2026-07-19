@@ -1,9 +1,9 @@
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "About | Alvalens",
+  title: "About | Waleed",
   description:
-    "Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions. Founder & CTO of Intervyou. Computer Science graduate from Universitas Negeri Malang.",
+    "Abdullah Waleed Ahmed — Software Engineering student at NUST, GSoC contributor at BRL-CAD, building systems software and full-stack products.",
 };
 export default function Layout({ children }) {
   return (

@@ -1,12 +1,12 @@
 {
-  "name": "hannelore-portfolio-website",
+  "name": "waleed-portfolio-website",
   "author": {
-    "name": "Hannelore Deppner",
-    "email": "deppner.hannelore@gmail.com",
-    "url": "https://hannelore.my.id"
+    "name": "Abdullah Waleed Ahmed",
+    "email": "iwaleedahmed05@gmail.com",
+    "url": "https://github.com/AWaleed-Ahmed"
   },
   "license": "GPL-3.0",
-  "copyright": "Copyright (C) 2025 Hannelore Deppner",
+  "copyright": "Copyright (C) 2026 Abdullah Waleed Ahmed",
   "version": "1.0.0",
   "private": true,
   "scripts": {

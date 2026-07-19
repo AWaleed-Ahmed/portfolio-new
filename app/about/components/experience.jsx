@@ -6,19 +6,29 @@ import { useState } from "react";
 const experiences = [
 	{
 		id: 1,
-		startDate: "Oct 2025",
+		startDate: "May 2026",
 		endDate: "Present",
-		company: "Babes-Bolyai University",
-		position: "Student",
-		type: "Full-time",
-		location: "Reşiţa, Romania",
+		company: "Google Summer of Code — BRL-CAD",
+		position: "Core Contributor, Python Bindings Engine",
+		type: "Remote",
+		location: "Remote",
 		description:
-			"Pursuing a Bachelor of Science in Computer Science with a CGPA of 4.00, focusing on industrial informatics, mechanical engineering, and AI.",
-		skills: ["C++", "Python", "HTML", "Industrial Automation", "Mechanical Engineering"],
+			"Architected a 3-layer Python binding infrastructure using Python, ctypes, and a custom C Bridge, exposing BRL-CAD's solid modeling engine to Python developers for the first time. Engineered a high-performance C Bridge translation boundary that isolates Python execution from compiler-specific C++ ABI details, eliminating toolchain-coupling risks across cross-platform builds.",
+		skills: ["Python", "C", "C++", "ctypes", "ABI Design", "Systems Programming"],
+	},
+	{
+		id: 2,
+		startDate: "Jun 2025",
+		endDate: "Jul 2025",
+		company: "Arcana Info",
+		position: "Web Development Intern",
+		type: "Internship",
+		location: "Islamabad, Pakistan",
+		description:
+			"Contributed to 100+ service package integrations on the corporate website, improving frontend modularity and long-term maintainability. Designed and shipped 15+ responsive frontend pages using React, Angular, and Radix UI, and partnered with senior engineers to debug API failures, improving error explainability.",
+		skills: ["React", "Angular", "Radix UI", "JavaScript", "API Debugging"],
 	},
 ];
-
-experiences.reverse();
 
 function Title() {
 	return (

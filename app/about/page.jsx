@@ -42,7 +42,7 @@ export default function Page() {
 							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
 							<Image
 								src={Hero}
-								alt="Hanelore Deppner"
+								alt="Abdullah Waleed Ahmed"
 								fill
 								sizes="(max-width: 768px) 80vw, 30vw"
 								className="object-cover"
