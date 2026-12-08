@@ -2,6 +2,73 @@
   "Projects": [
     {
       "show": true,
+      "title": "Raphael",
+      "desc": [
+        "Open-source AI agent that investigates failed Kubernetes deployments, tests fixes in a sandbox and opens draft pull requests for a person to review. Currently in development."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "https://github.com/AWaleed-Ahmed/Raphael",
+      "thumbnail": "/image/raphael/1.jpg",
+      "images": [
+        "/image/raphael/1.jpg",
+        "/image/raphael/2.jpg"
+      ],
+      "tech": [
+        "Python",
+        "LangGraph",
+        "Kubernetes"
+      ],
+      "slug": "raphael",
+      "category": [1, 9]
+    },
+    {
+      "show": true,
+      "title": "Raqam",
+      "desc": [
+        "AI bookkeeping app, co-built with a five-contributor team, that turns receipts, bank statements and chat messages into financial records that users review before saving.",
+        "Redesigned the AI assistant chat, built the income-tax draft flow and added support for users' own AI provider keys.",
+        "Split the AI and bookkeeping work into written plans and handoffs for the team."
+      ],
+      "year": "2026",
+      "preview": "https://raqam-alpha.vercel.app/",
+      "code": "https://github.com/AmazingDude/raqam",
+      "thumbnail": "/image/raqam/1.png",
+      "images": [
+        "/image/raqam/1.png"
+      ],
+      "tech": [
+        "Next.js",
+        "Supabase",
+        "LLM APIs"
+      ],
+      "slug": "raqam",
+      "category": [1]
+    },
+    {
+      "show": true,
+      "title": "Symbiance",
+      "desc": [
+        "Watch party app that synchronizes video playback between friends in private rooms, with around 20 users. Built the Firefox extension and co-built the desktop app.",
+        "Fixed playback sync and delay problems, added Linux support, and released Windows and Linux downloads that need no separate Node.js or Cloudflare setup."
+      ],
+      "year": "2026",
+      "preview": "https://github.com/AWaleed-Ahmed/Symbiance/releases",
+      "code": "https://github.com/AWaleed-Ahmed/Symbiance",
+      "thumbnail": "/image/symbiance/1.png",
+      "images": [
+        "/image/symbiance/1.png"
+      ],
+      "tech": [
+        "Electron",
+        "WebSockets",
+        "Cloudflare"
+      ],
+      "slug": "symbiance",
+      "category": [1]
+    },
+    {
+      "show": true,
       "title": "Pitchside Pulse",
       "desc": [
         "Real-time World Cup companion app that turns live TxLINE match feeds into an interactive fan experience with live momentum tracking and a Shock Index for key match moments.",
