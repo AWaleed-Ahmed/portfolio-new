@@ -125,7 +125,7 @@ export default function About() {
 							A few things I&apos;m proud of so far:
 						</p>
 						<ul className="list-disc pl-5 mb-4 space-y-2">
-							<li><span className="font-semibold text-black">GSoC at BRL-CAD:</span> Architecting a 3-layer Python binding infrastructure with a custom C Bridge — bringing BRL-CAD&apos;s solid modeling engine to Python developers for the first time.</li>
+							<li><span className="font-semibold text-black">GSoC at BRL-CAD:</span> Built a 3-layer Python binding system with a custom C bridge, bringing BRL-CAD&apos;s solid modeling engine to Python developers for the first time.</li>
 							<li><span className="font-semibold text-black">Open Source:</span> Merged upstream PRs on BRL-CAD/MOOSE designing the core C ABI layer for cross-language bindings.</li>
 							<li><span className="font-semibold text-black">Hackathons:</span> Led EveManagement as Technical Lead to 1st place at DevCon &apos;26, integrating speech and AI hand-gesture recognition.</li>
 							<li><span className="font-semibold text-black">Full-Stack Shipping:</span> Built Pitchside Pulse (live World Cup companion), kobiOS (mini OS kernel simulator), and a crime analysis system using real High Court data from Pakistan.</li>

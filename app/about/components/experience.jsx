@@ -7,13 +7,13 @@ const experiences = [
 	{
 		id: 1,
 		startDate: "May 2026",
-		endDate: "Present",
+		endDate: "Aug 2026",
 		company: "Google Summer of Code — BRL-CAD",
-		position: "Core Contributor, Python Bindings Engine",
+		position: "Python Bindings Contributor",
 		type: "Remote",
 		location: "Remote",
 		description:
-			"Architected a 3-layer Python binding infrastructure using Python, ctypes, and a custom C Bridge, exposing BRL-CAD's solid modeling engine to Python developers for the first time. Engineered a high-performance C Bridge translation boundary that isolates Python execution from compiler-specific C++ ABI details, eliminating toolchain-coupling risks across cross-platform builds.",
+			"Built Python bindings for BRL-CAD's C++ modeling engine in three layers: a stable C ABI, a ctypes adapter and a typed Python API. Contributed 13 pull requests that maintainers reviewed and merged, made the bindings installable with pip, and continued contributing after the program ended.",
 		skills: ["Python", "C", "C++", "ctypes", "ABI Design", "Systems Programming"],
 	},
 	{
@@ -25,8 +25,8 @@ const experiences = [
 		type: "Internship",
 		location: "Islamabad, Pakistan",
 		description:
-			"Contributed to 100+ service package integrations on the corporate website, improving frontend modularity and long-term maintainability. Designed and shipped 15+ responsive frontend pages using React, Angular, and Radix UI, and partnered with senior engineers to debug API failures, improving error explainability.",
-		skills: ["React", "Angular", "Radix UI", "JavaScript", "API Debugging"],
+			"Migrated 100+ pages of a travel website to reusable React components and rewrote API errors as clear messages for users.",
+		skills: ["React", "JavaScript", "API Debugging"],
 	},
 ];
 

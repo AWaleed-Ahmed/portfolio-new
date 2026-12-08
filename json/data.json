@@ -55,9 +55,9 @@
       "year": "2026",
       "preview": "https://github.com/AWaleed-Ahmed/Symbiance/releases",
       "code": "https://github.com/AWaleed-Ahmed/Symbiance",
-      "thumbnail": "/image/symbiance/1.png",
+      "thumbnail": "/image/symbiance/app.png",
       "images": [
-        "/image/symbiance/1.png"
+        "/image/symbiance/app.png"
       ],
       "tech": [
         "Electron",

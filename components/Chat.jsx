@@ -21,11 +21,11 @@ export default function Chat() {
 	}, [messages, isOpen]);
 
 	const predefinedQA = {
-		"who are you": "I represent Abdullah Waleed Ahmed, a Software Engineering student at NUST (CGPA 3.55) in Islamabad. He's a GSoC core contributor at BRL-CAD working on Python bindings for solid modeling.",
+		"who are you": "I represent Abdullah Waleed Ahmed, a Software Engineering student at NUST (CGPA 3.55) in Islamabad. He completed Google Summer of Code 2026 with BRL-CAD and builds AI products and open-source tools.",
 		"skills": "Waleed works with C++, Python, JavaScript, C, Java, C#, Dart, and SQL. Frameworks include React, Next.js, Node.js, Express, Angular, Flutter, and TailwindCSS. He also specializes in ABI/C-Bridge translation and systems architecture.",
-		"contact": "You can reach Waleed at iwaleedahmed05@gmail.com, +92-333-5946311, or github.com/AWaleed-Ahmed. He's based in Islamabad, Pakistan.",
-		"experience": "Waleed is a GSoC Core Contributor at BRL-CAD (May 2026–Present), architecting Python bindings via a C Bridge. He also interned at Arcana Info as a Web Development Intern, shipping 15+ responsive pages and 100+ service package integrations.",
-		"projects": "Check out Pitchside Pulse (World Cup companion app), kobiOS (mini OS kernel simulator), EveManagement (DevCon '26 winner), Crime Analysis & Prediction, and his BRL-CAD/MOOSE open-source work!",
+		"contact": "You can reach Waleed at iwaleedahmed05@gmail.com or github.com/AWaleed-Ahmed. He's based in Islamabad, Pakistan.",
+		"experience": "Waleed built Python bindings for BRL-CAD during Google Summer of Code 2026, with 13 merged pull requests. He also interned at Arcana Info, where he migrated 100+ pages to React.",
+		"projects": "Check out Symbiance (watch party app), Raqam (AI bookkeeping), Raphael (AI agent for Kubernetes), Pitchside Pulse (World Cup companion app), kobiOS (mini OS kernel simulator), EveManagement (DevCon '26 winner), Crime Analysis & Prediction, and his BRL-CAD/MOOSE open-source work!",
 		"default": "I'm just a simple frontend bot, so I might not understand everything! Try asking about 'skills', 'experience', 'projects', or 'contact'."
 	};
 

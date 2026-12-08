@@ -21,6 +21,25 @@ const category = {
 	9: "Other",
 };
 
+const highlights = [
+	{
+		title: "Symbiance",
+		text: "A watch party app with around 20 users that keeps video playback in sync between friends in private rooms. I built the Firefox extension, co-built the desktop app and released it for Windows and Linux.",
+		image: "/image/symbiance/app.png",
+		link: "https://github.com/AWaleed-Ahmed/Symbiance/releases",
+		linkLabel: "Download",
+		code: "https://github.com/AWaleed-Ahmed/Symbiance",
+	},
+	{
+		title: "Raqam",
+		text: "An AI bookkeeping app, built with a five-contributor team, that turns receipts, bank statements and chat messages into financial records. I redesigned the assistant chat, built the income-tax draft flow and added support for users' own AI provider keys.",
+		image: "/image/raqam/1.png",
+		link: "https://raqam-alpha.vercel.app/",
+		linkLabel: "Try it",
+		code: "https://github.com/AmazingDude/raqam",
+	},
+];
+
 export default function Page() {
 	const [activeCategory, setActiveCategory] = useState(1);
 	const projects = Projects.Projects.filter((item) => item.show === true);
@@ -81,9 +100,50 @@ export default function Page() {
 				<div className="mt-10 flex flex-col justify-start items-center w-full pl-10 md:pl-32">
 					<div className="flex justify-center items-center flex-col my-5 self-start ">
 						<Hr variant="long"></Hr>
-						<h1 className="text-3xl font-bold mt-3">Hightlight</h1>
+						<h1 className="text-3xl font-bold mt-3">Highlights</h1>
 					</div>
 				</div>
+				{highlights.map((item) => (
+					<div
+						key={item.title}
+						className="relative w-full mx-auto container gap-8 px-10 grid grid-cols-1 md:grid-cols-2 items-center mb-16">
+						<motion.div
+							initial={{ opacity: 0, y: 40 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true }}
+							className="relative w-full aspect-video shadow-lg rounded-lg overflow-hidden bg-slate-200">
+							<Image
+								src={item.image}
+								alt={`${item.title} screenshot`}
+								fill
+								className="object-cover object-top"
+								sizes="(max-width: 768px) 90vw, 45vw"
+							/>
+						</motion.div>
+						<motion.div
+							initial={{ opacity: 0, y: 40 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							viewport={{ once: true }}
+							className="flex justify-center items-start flex-col md:px-10">
+							<h2 className="text-2xl font-bold tracking-wider mb-3">
+								{item.title}
+							</h2>
+							<p className="text-gray-600 title text-lg">{item.text}</p>
+							<div className="mt-3">
+								<Button variation="primary">
+									<a href={item.link} target="_blank" rel="noopener noreferrer">
+										{item.linkLabel}
+									</a>
+								</Button>
+								<Button variation="secondary">
+									<a href={item.code} target="_blank" rel="noopener noreferrer">
+										Source
+									</a>
+								</Button>
+							</div>
+						</motion.div>
+					</div>
+				))}
 				{/* BRL-CAD / MOOSE */}
 				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-16">
 					<div className="flex justify-center items-start flex-col mb-5 ">
@@ -186,117 +246,6 @@ export default function Page() {
 						</div>
 					</motion.div>
 				</div>
-				{/* Pitchside Pulse */}
-				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-10">
-					<div className="flex justify-center items-start flex-col mb-5 ">
-						<div className="images relative w-full  aspect-square">
-							<div className="absolute top-28 left-10 h-[40%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150 z-10">
-								<motion.div
-									initial={{ opacity: 0, scale: 0.5, x: 100 }}
-									whileInView={{
-										opacity: 1,
-										scale: 1,
-										x: 0,
-									}}
-									className="relative w-full h-full shadow-lg">
-									<img
-										src="/image/pitchside/1.png"
-										alt="Pitchside Pulse"
-										className="w-full h-full object-cover rounded-lg"
-									/>
-								</motion.div>
-							</div>
-							<div className="absolute top-10 right-28 h-[30%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
-								<motion.div
-									initial={{
-										opacity: 0,
-										scale: 0.5,
-										x: -100,
-									}}
-									whileInView={{
-										opacity: 1,
-										scale: 1,
-										x: 0,
-									}}
-									transition={{ delay: 0.3 }}
-									className="relative w-full h-full shadow-lg ">
-									<img
-										src="/image/pitchside/2.png"
-										alt="Pitchside Pulse match view"
-										className="w-full h-full object-cover rounded-lg"
-									/>
-								</motion.div>
-							</div>
-							<div className="absolute bottom-10 md:bottom-26 right-20 h-[35%]  aspect-video grayscale hover:grayscale-0 transition-all ease duration-300 hover:scale-150">
-								<motion.div
-									initial={{
-										opacity: 0,
-										scale: 0.5,
-										x: -100,
-									}}
-									whileInView={{
-										opacity: 1,
-										scale: 1,
-										x: 0,
-									}}
-									transition={{
-										delay: 0.5,
-									}}
-									className="relative w-full h-full shadow-lg">
-									<img
-										src="/image/pitchside/3.png"
-										alt="Pitchside Pulse Fan IQ shop"
-										className="w-full h-full object-cover rounded-lg"
-									/>
-								</motion.div>
-							</div>
-						</div>
-					</div>
-					<motion.div
-						className="flex justify-center items-start flex-col mb-5 md:px-10"
-						initial={{
-							opacity: 0,
-							x: 200,
-						}}
-						whileInView={{
-							opacity: 1,
-							x: 0,
-						}}
-						transition={{
-							delay: 0.5,
-							type: "spring",
-						}}>
-						<h2 className="text-2xl font-bold tracking-wider mb-3">
-							Pitchside Pulse
-						</h2>
-						<p className="text-gray-600 text-justify title text-lg">
-							<strong>Real-time World Cup companion</strong> — Turns live TxLINE
-							match feeds into an interactive fan experience with momentum tracking
-							and a Shock Index for key match moments. Built Fan IQ (30-second
-							live-prediction game + global leaderboard), a Telegram alert bot on
-							AWS Lambda, and Solana micropayments for a premium Matchday Pass
-							with Privy auth.
-						</p>{" "}
-						<div className="mt-3">
-							<Button variation="primary">
-								<a
-									href="https://github.com/MuhammadAashirAslam/PitchSidePulse"
-									target="_blank"
-									rel="noopener noreferrer">
-									Source
-								</a>
-							</Button>
-							<Button variation="secondary">
-								<a
-									href="https://pitchsidepulse.vercel.app/"
-									target="_blank"
-									rel="noopener noreferrer">
-									Preview
-								</a>
-							</Button>
-						</div>
-					</motion.div>
-				</div>
 				<div className="mt-16 flex flex-col justify-start items-center w-full pl-10 md:pl-32">
 					<div className="flex justify-center items-center flex-col my-5 self-start">
 						<Hr variant="long"></Hr>
@@ -314,7 +263,7 @@ export default function Page() {
 								delay: 0.7,
 								type: "spring",
 							}}>
-							Other Note Worthy Projects
+							Other Noteworthy Projects
 						</motion.h1>
 					</div>
 				</div>

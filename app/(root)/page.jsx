@@ -16,7 +16,7 @@ import ProjectAll from "@/public/image/projects.png";
 // icons
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 function ScrollIndicator() {
 	const { activeIndex } = useFullPage();
@@ -386,21 +386,6 @@ const MyPage = () => {
 								<FontAwesomeIcon
 									icon={faGithub}
 									className="text-3xl"
-								/>
-							</motion.a>
-							<motion.a
-								href="tel:+923335946311"
-								aria-label="Phone number"
-								className="flex justify-center items-center bg-gray-700 w-14 h-14 rounded-full text-gray-100 hover:bg-gray-400 transition-all ease-in-out duration-300"
-								initial={{ opacity: 0, y: 40 }}
-								whileInView={{ opacity: 1, y: 0 }}
-								transition={{
-									y: { delay: 0.4 },
-									opacity: { delay: 0.5 },
-								}}>
-								<FontAwesomeIcon
-									icon={faPhone}
-									className="text-2xl"
 								/>
 							</motion.a>
 						</div>
